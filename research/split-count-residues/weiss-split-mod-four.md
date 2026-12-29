@@ -24,4 +24,4 @@ Appending a final tile gives \(T_s(j)=T_{s-1}(j-1)+T_{s-2}(j-1)\), with indices 
 
 As \(s\ge5\) and \(m\ge f+2\) in these new cases, \(m_E-1>f+1\), excluding \(N=2^{m_E-1}\). If \(m\le f+1\le s\), the preceding lower bound on the clique reliability remains \(R(K_s)\ge (91/128)(15/16)\). The independent-vertex factor is at least \(1-s2^{-s}\ge27/32\), since \(s2^{-s}\) decreases for \(s\ge5\). Thus the reliability is at least \((91/128)(15/16)(27/32)>1/2\). The valuation and finite-profile computations leave the other residue and parity classes open.
 
-The complete normalized table \((N/2^f)M^{-1}mod4\) is indexed by \(smod12\) and recorded in `WeissTilingModFour.residueTable`. The theorem `WeissTilingModFour.residues_table` checks it for every natural \(s\). For \(m\ge f+3\) it also follows by reducing the [mod-eight table](weiss-split-mod-eight.md).
+The complete normalized table \((N/2^f)M^{-1}\bmod4\) is indexed by \(s\bmod12\) and recorded in `WeissTilingModFour.residueTable`. The theorem `WeissTilingModFour.residues_table` checks it for every natural \(s\). For \(m\ge f+3\) it also follows by reducing the [mod-eight table](weiss-split-mod-eight.md).
