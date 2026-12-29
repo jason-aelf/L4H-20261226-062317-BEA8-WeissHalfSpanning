@@ -31,3 +31,5 @@ The join has at least eight edges under these hypotheses. The half count has val
 ## Exact replay
 
 Run the included Python checker from this directory with assertions enabled. It compares exact partition counts with direct spanning-subgraph enumeration on small joins and verifies the mod-four identity and bridge cases. The original note and code are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[WeissJoinModFour.lean](WeissJoinModFour.lean) verifies the parity of the neighbor-choice base and the complete per-partition reduction in `WeissJoinModFour.partition_term_eq`. It takes the block sizes and internal edge count as inputs. The graph-theoretic partition inversion is proved above. The file passed Lean 4.35.0 with trust level zero, warnings as errors and `leanchecker`.
